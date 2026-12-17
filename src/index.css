@@ -1,4 +1,291 @@
 @import "tailwindcss";
-body{
-  background: rgb(226, 226, 255);
+
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #101522;
+  color: #E5ECF7;
+  min-height: 100vh;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 25px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #1B2335;
+  padding: 22px 35px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  border: 1px solid #303D56;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.navh2 {
+  font-size: 25px;
+  font-weight: 800;
+  color: #8CB8FF;
+  letter-spacing: -0.8px;
+}
+
+.navbar > div {
+  display: flex;
+  gap: 12px;
+}
+
+/* NAV BUTTONS */
+
+.navbutton {
+  padding: 11px 19px;
+  border: 1px solid #394966;
+  background: #25334D;
+  color: #E5ECF7;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.navbutton:hover {
+  background: #78A9FF;
+  color: #101522;
+  border-color: #78A9FF;
+  transform: translateY(-2px);
+}
+
+/* HOME PAGE */
+
+.welcome-card {
+  background: linear-gradient(135deg, #202E4B, #304C78);
+  padding: 75px 55px;
+  border-radius: 20px;
+  color: #FFFFFF;
+  min-height: 420px;
+  border: 1px solid #425E8A;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.welcome-card h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 22px;
+  letter-spacing: -1px;
+  color: #F2F6FF;
+}
+
+.welcome-card p {
+  font-size: 16px;
+  color: #CFDCF2;
+  margin-bottom: 16px;
+  line-height: 1.7;
+}
+
+/* NOTE FORM */
+
+.note-form {
+  max-width: 550px;
+  margin: 45px auto;
+  padding: 30px 40px;
+  background: #1B2335;
+  border-radius: 18px;
+  border: 1px solid #303D56;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+}
+
+.font-bold {
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #E5ECF7;
+}
+
+/* INPUT AND TEXTAREA */
+
+.note-form input,
+.note-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #394966;
+  border-radius: 9px;
+  background: #121A2A;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  color: #E5ECF7;
+  transition: 0.3s;
+}
+
+.note-form input::placeholder,
+.note-form textarea::placeholder {
+  color: #8493AC;
+}
+
+.note-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.note-form input:focus,
+.note-form textarea:focus {
+  border-color: #78A9FF;
+  background: #172238;
+  box-shadow: 0 0 0 3px rgba(120,169,255,0.12);
+}
+
+/* SAVE BUTTON */
+
+.primary-btn {
+  width: 100%;
+  background: #78aaffd5;
+  color: #101522;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 22px;
+  transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #A4C5FF;
+  transform: translateY(-2px);
+}
+
+/* NOTES GRID */
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 30px;
+}
+
+/* NOTE CARD */
+
+.note-card {
+  background: #1B2335;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #303D56;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.18);
+  transition: 0.3s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+  border-color: #78A9FF;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.note-card h1 {
+  font-size: 21px;
+  color: #8CB8FF;
+  margin-bottom: 12px;
+}
+
+.note-card p {
+  color: #B9C5D9;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+
+/* EDIT BUTTON */
+
+.edit-btn {
+  background: #293C5C;
+  color: #A9C9FF;
+  padding: 10px 20px;
+  border: 1px solid #405B83;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.edit-btn:hover {
+  background: #78A9FF;
+  color: #101522;
+}
+
+/* DELETE BUTTON */
+
+.delete-btn {
+  background: #432B3A;
+  color: #F0A6BA;
+  padding: 10px 20px;
+  border: 1px solid #694154;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #B65370;
+  color: #FFFFFF;
+}
+
+.edbtn {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  .navbar {
+    padding: 18px;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .navbar > div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .welcome-card {
+    padding: 45px 25px;
+    min-height: 350px;
+  }
+
+  .welcome-card h1 {
+    font-size: 30px;
+  }
+
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .note-form {
+    padding: 25px 20px;
+  }
 }

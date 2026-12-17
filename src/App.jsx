@@ -7,7 +7,7 @@ export default function App(){
     let [page,setpages] = useState("home")
 
     return(
-        <>
+        <div className="container">
             <Navbar setpages={setpages}/>
             <Notes 
                 notes = {notes}
@@ -15,7 +15,7 @@ export default function App(){
                 page = {page}
                 setpages={setpages}
             />
-        </>
+        </div>
     )
 
 }
